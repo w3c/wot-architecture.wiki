@@ -1,5 +1,7 @@
 This page serves for faster iterations and discussions of our terminology.
 
+Please do not alter the definitions directly but provide comments under the definition text. The usage of the `> ` prefix might be helpful.
+
 ## TD
 #### See Thing Description
 
@@ -31,16 +33,16 @@ This page serves for faster iterations and discussions of our terminology.
 #### The Resource Description Framework (RDF) of the Semantic Web [rdf11-concepts](https://www.w3.org/TR/rdf11-concepts/)
 
 ## Thing
-#### An entity (either a physical device or a software service) whose metadata and interfaces are described by a WoT Thing Description.
+#### An entity (either a physical device or a software service) whose metadata and interfaces are described by a WoT Thing Description. A Thing can be an existing device (or service) augmented by a Thing Description or an entity that that natively implements WoT building blocks (e.g., Protocol Bindings or the Scripting API).
 
 ## Servient
-#### An entity that can act either as a WoT Client or as a WoT Server (or both), eg that can both expose and consume Thing Descriptions. Since a WoT Servient is also a WoT Server, it is also a WoT Thing.
+#### An entity that implements WoT building blocks and both consumes Things and exposes one or more Things. Servients usually have multiple Protocol Bindings to enable interaction with different devices. Servients can implement the Scripting API.
 
 ## WoT Server
-#### An entity that exposes a network interface consistent with a WoT Thing Description. A WoT Server is a type of WoT Thing.
+#### An entity that exposes a network interface consistent with a WoT Thing Description. A Thing is at least a WoT Server. WoT Server is also used to refer to a Servient in server role only.
 
 ## WoT Client
-#### An entity that can connect with ("consume") a network interface described by a WoT Thing Description.
+#### An entity that can connect with ("consume") a network interface described by a WoT Thing Description. WoT Clients usually implement multiple Protocol Bindings. WoT Client is also used to refer to a Servient in client role only.
 
 ## Binding Templates
 T.B.D.
@@ -50,7 +52,7 @@ T.B.D.
 > > more
 
 ## Protocol Binding
-#### A mapping from operations on the WoT resource model to specific operations of a protocol (see 3.1.2 Protocol Bindings)
+#### A mapping from Interaction of the TD Interaction Model (e.g., Property read) to specific operations of a protocol (e.g., HTTP GET).
 
 ## Scripting API
 #### The application-facing programming interface provided by a Servient; comparable to the Web browser APIs.
