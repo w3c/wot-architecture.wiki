@@ -43,7 +43,11 @@ This page serves for faster iterations and discussions of our terminology.
 #### An entity that can connect with ("consume") a network interface described by a WoT Thing Description.
 
 ## Binding Templates
-#### 
+T.B.D.
+
+> Test
+
+> > more
 
 ## Protocol Binding
 #### A mapping from operations on the WoT resource model to specific operations of a protocol (see 3.1.2 Protocol Bindings)
