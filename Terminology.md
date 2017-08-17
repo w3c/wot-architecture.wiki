@@ -2,6 +2,10 @@ This page serves for faster iterations and discussions of our terminology.
 
 Please do not alter the definitions directly but provide comments under the definition text. The usage of the `> ` prefix might be helpful.
 
+> We may want to also add "application" and distinguish between applications that expose things and those that consume things. Related terms are "application hubs" and "gateways". Hubs host applications, potentially including web applications as user interfaces for services. Gateways are important for bridging different networking technologies and different security domains. An application hub may often also act as a gateway.
+
+> Another addition would address the concept of republishing a thing, e.g. to expose a thing on a cloud server where the thing is a proxy for a thing exposed by a device or application hub behind a network firewall.
+
 ## TD
 #### See Thing Description
 
